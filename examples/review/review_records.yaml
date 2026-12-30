@@ -1,0 +1,26 @@
+# Human review records for AI-drafted cases (example).
+# decision: accepted | revised | rejected
+- case_id: TC-001
+  decision: accepted
+  reviewer_note: 覆盖定位范围校验，预期明确
+- case_id: TC-002
+  decision: revised
+  reviewer_note: 补充重复打卡的幂等断言
+- case_id: TC-003
+  decision: accepted
+  reviewer_note: 迟到边界 30 分钟已覆盖
+- case_id: TC-004
+  decision: rejected
+  reason: 与 TC-001 重复
+- case_id: TC-005
+  decision: revised
+  reviewer_note: 补卡次数边界需补第 3/4 次对比
+- case_id: TC-006
+  decision: rejected
+  reason: 预期结果不可验证
+- case_id: TC-007
+  decision: accepted
+  reviewer_note: 审批状态流转完整
+- case_id: TC-008
+  decision: accepted
+  reviewer_note: 拒绝原因必填已覆盖
